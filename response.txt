@@ -1,0 +1,5 @@
+The installation of VS Code is taught in Video 1.
+
+In this video, you can learn about the basics of VS Code, including what it is, why it's used, and how it works. The content starts at around 0:27 seconds, where the instructor explains "Now what is VS Code here?" and continues until approximately 0:28 seconds, where they start talking about what is in VS Code.
+
+You can watch Video 1 to get a better understanding of how VS Code is used for web development.
